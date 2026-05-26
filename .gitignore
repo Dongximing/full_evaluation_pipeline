@@ -1,0 +1,8 @@
+**/cloned_repos/
+**/cloned_repos
+.env
+*_ignore
+*_ignore.*
+
+experiments/
+experiments
